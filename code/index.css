@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{margin:0}.glass-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);backdrop-filter:blur(12px)}
+
+.labs-demo-notice{background:#172033;color:#fff;padding:10px 16px;font:500 13px/1.5 system-ui,sans-serif;position:relative;z-index:20;text-align:center}
+.labs-demo-app{position:relative;isolation:isolate}
